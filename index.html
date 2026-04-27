@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Pet Adoption System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>Pet Adoption System</h1>
+
+    <!-- ADD PET -->
+    <div class="card">
+      <h2>Add New Pet</h2>
+
+      <input id="name" placeholder="Pet Name">
+      <input id="breed" placeholder="Breed">
+      <input id="age" type="number" placeholder="Age">
+      <input id="description" placeholder="Description">
+
+      <button onclick="addPet()">Add Pet</button>
+    </div>
+
+    <!-- PET LIST -->
+    <div class="card">
+      <h2>All Pets</h2>
+      <button onclick="loadPets()">Refresh</button>
+      <div id="list"></div>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
